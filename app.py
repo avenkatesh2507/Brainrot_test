@@ -10,7 +10,7 @@ app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = 'uploads'
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024
 
-API_KEY_GEMINI = "AIzaSyDcUVVpt4d_xqHuQQsAZrVPLognTnQKDSs"
+API_KEY_GEMINI = os.getenv("API_KEY_GEMINI")
 GEMINI_MODEL = "gemini-2.5-flash"
 GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 
